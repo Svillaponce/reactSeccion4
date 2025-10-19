@@ -1,0 +1,12 @@
+D:/RN/MyFirstApp/android/app/.cxx/Debug/6v6e6j50/arm64-v8a/CMakeFiles/appmodules.dir
+D:/RN/MyFirstApp/android/app/.cxx/Debug/6v6e6j50/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/RN/MyFirstApp/android/app/.cxx/Debug/6v6e6j50/arm64-v8a/CMakeFiles/rebuild_cache.dir
+D:/RN/MyFirstApp/android/app/.cxx/Debug/6v6e6j50/arm64-v8a/VectorIconsMaterialDesignIcons_autolinked_build/CMakeFiles/react_codegen_VectorIconsMaterialDesignIcons.dir
+D:/RN/MyFirstApp/android/app/.cxx/Debug/6v6e6j50/arm64-v8a/VectorIconsMaterialDesignIcons_autolinked_build/CMakeFiles/edit_cache.dir
+D:/RN/MyFirstApp/android/app/.cxx/Debug/6v6e6j50/arm64-v8a/VectorIconsMaterialDesignIcons_autolinked_build/CMakeFiles/rebuild_cache.dir
+D:/RN/MyFirstApp/android/app/.cxx/Debug/6v6e6j50/arm64-v8a/safeareacontext_autolinked_build/CMakeFiles/react_codegen_safeareacontext.dir
+D:/RN/MyFirstApp/android/app/.cxx/Debug/6v6e6j50/arm64-v8a/safeareacontext_autolinked_build/CMakeFiles/edit_cache.dir
+D:/RN/MyFirstApp/android/app/.cxx/Debug/6v6e6j50/arm64-v8a/safeareacontext_autolinked_build/CMakeFiles/rebuild_cache.dir
+D:/RN/MyFirstApp/android/app/.cxx/Debug/6v6e6j50/arm64-v8a/RNVectorIconsSpec_autolinked_build/CMakeFiles/react_codegen_RNVectorIconsSpec.dir
+D:/RN/MyFirstApp/android/app/.cxx/Debug/6v6e6j50/arm64-v8a/RNVectorIconsSpec_autolinked_build/CMakeFiles/edit_cache.dir
+D:/RN/MyFirstApp/android/app/.cxx/Debug/6v6e6j50/arm64-v8a/RNVectorIconsSpec_autolinked_build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,4 @@
+D:/RN/MyFirstApp/android/app/.cxx/Debug/6v6e6j50/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/foo.dir
+D:/RN/MyFirstApp/android/app/.cxx/Debug/6v6e6j50/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/boo.dir
+D:/RN/MyFirstApp/android/app/.cxx/Debug/6v6e6j50/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/edit_cache.dir
+D:/RN/MyFirstApp/android/app/.cxx/Debug/6v6e6j50/x86/CMakeFiles/_CMakeLTOTest-CXX/bin/CMakeFiles/rebuild_cache.dir

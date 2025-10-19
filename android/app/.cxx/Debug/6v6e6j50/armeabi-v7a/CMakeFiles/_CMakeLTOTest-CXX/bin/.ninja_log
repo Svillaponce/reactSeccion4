@@ -1,0 +1,4 @@
+# ninja log v5
+0	42	7825937473870707	CMakeFiles/foo.dir/foo.cpp.o	d3d15def7adde708
+8	51	7825937473925937	CMakeFiles/boo.dir/main.cpp.o	d74447fcfe56695b
+43	118	7825937474480155	libfoo.a	5d0c9939f33aca10
